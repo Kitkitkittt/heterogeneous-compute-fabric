@@ -1,5 +1,7 @@
 # Compute Fabric Context
 
+**Operator topology:** a single Pilot control workstation is the interactive interface. There is no separate development node. Project coding, builds and tests execute on independently admitted workers; persistent services and recoverable state remain separately owned. Public examples do not describe live host identities, active admission or a current capacity inventory.
+
 ## Purpose
 
 This repository defines a public conceptual model for assigning work to independently managed machines through explicit roles, capabilities, and admission gates.

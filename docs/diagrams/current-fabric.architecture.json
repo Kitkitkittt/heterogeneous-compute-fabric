@@ -16,13 +16,13 @@
         "id": "node-fleet",
         "label": "Node fleet",
         "focus": ["dev", "compute", "cloud", "deploy"],
-        "note": "Compare the four real node assignments and their distinct workload roles."
+        "note": "Compare the reference role archetypes and historical worker examples."
       }
     ]
   },
   "components": [
     { "id": "request", "type": "external", "label": "Work request", "sublabel": "capabilities + acceptance", "pos": [50, 300], "size": [170, 78] },
-    { "id": "dev", "type": "frontend", "label": "dev-01", "sublabel": "Ryzen 7 7840S · 32 GiB · Radeon 780M", "tag": "interactive control", "pos": [260, 270], "size": [240, 138] },
+    { "id": "dev", "type": "frontend", "label": "Pilot", "sublabel": "Control-only workstation", "tag": "operator control", "pos": [260, 270], "size": [240, 138] },
     { "id": "source", "type": "messagebus", "label": "Versioned source", "sublabel": "reviewed commits", "pos": [550, 300], "size": [200, 78] },
     { "id": "compute", "type": "backend", "label": "compute-01", "sublabel": "Core i5-12400F · 48 GB · RTX 4060 Ti 16 GB", "tag": "CPU · RAM · CUDA", "pos": [800, 105], "size": [270, 138] },
     { "id": "cloud", "type": "cloud", "label": "cloud-01", "sublabel": "4 ARM OCPUs · 24 GB · 50 GB-class volume", "tag": "ARM64 remote capacity", "pos": [800, 300], "size": [270, 138] },
@@ -48,7 +48,7 @@
     { "id": "operations-source", "from": "operations", "to": "source", "label": "operational mapping", "variant": "dashed", "fromSide": "top", "toSide": "bottom" }
   ],
   "cards": [
-    { "dot": "cyan", "title": "Route by capability", "items": ["Interactive work stays responsive", "CPU, RAM, CUDA, and ARM64 are independent constraints"] },
+    { "dot": "cyan", "title": "Route by capability", "items": ["Pilot controls; workers execute", "CPU, RAM, CUDA, and ARM64 are independent constraints"] },
     { "dot": "emerald", "title": "Move immutable outputs", "items": ["Git carries reviewed source", "Artifact storage carries build and deployment inputs"] },
     { "dot": "violet", "title": "Keep operations private", "items": ["Public hardware specs support planning", "Access identities, credentials, and live evidence stay restricted"] }
   ]
