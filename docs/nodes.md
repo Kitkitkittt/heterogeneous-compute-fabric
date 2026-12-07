@@ -1,10 +1,18 @@
 # Node specifications
 
+**Operator topology:** a single Pilot control workstation is the interactive interface. There is no separate development node. Project coding, builds and tests execute on independently admitted workers; persistent services and recoverable state remain separately owned. Public examples do not describe live host identities, active admission or a current capacity inventory.
+
 These specifications combine reusable node archetypes with public-safe hardware summaries for the current assignments. Hostnames, addresses, users, credentials, API keys, services, access paths, live utilization, and recovery data remain private.
 
 **Inventory documentation evidence:** The original `dev-01`, `compute-01`, `cloud-01`, and `deploy-01` hardware summaries inherit the capacity-documentation change dated **2026-08-28** in this repository's history. The additional cloud ordinals carry their own evidence dates below: **2026-09-26** for `cloud-02` and **2026-10-13** for `cloud-03`. These are nominal inventory summaries, not a fresh hardware audit, benchmark, or proof of current admission.
 
-## `dev-01` — Development/control
+## Pilot — interactive control (current archetype)
+
+The single control workstation owns operator interaction, remote navigation and coordination. It is not an execution worker or the sole keeper of durable task or production state. Admission and connection details are private.
+
+## Historical `dev-01` — retired development/control slot
+
+The dated hardware, responsibilities and admission criteria below describe the old role only. They are retained as historical context, not a placement instruction or reusable admission record.
 
 | Resource | Public specification |
 | --- | --- |

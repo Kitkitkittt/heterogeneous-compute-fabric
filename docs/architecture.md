@@ -1,14 +1,16 @@
 # Architecture
 
+**Operator topology:** a single Pilot control workstation is the interactive interface. There is no separate development node. Project coding, builds and tests execute on independently admitted workers; persistent services and recoverable state remain separately owned. Public examples do not describe live host identities, active admission or a current capacity inventory.
+
 ## System model
 
 ![Heterogeneous compute fabric architecture](diagrams/current-fabric.svg)
 
 The diagram draws one representative `cloud-*` ordinal; the archetype's other ordinals are documented in [node specifications](nodes.md) but share the same routing gates.
 
-The current fabric separates four archetypes:
+The public reference separates four archetypes (the execution hardware examples are historical):
 
-1. `dev-01` owns interactive development and coordination;
+1. Pilot owns interactive control, coordination, research and remote-terminal navigation; project execution is delegated;
 2. `compute-01` executes bounded CPU, memory, and CUDA workloads;
 3. the `cloud-*` ordinals supply ARM64 remote capacity, admitted per ordinal
    because their sizes differ;
@@ -20,7 +22,7 @@ The [node specifications](nodes.md) publish planning-safe hardware facts. Hardwa
 
 ```text
 Node Slot          stable logical identity       <purpose>-<ordinal>
-  -> Archetype      public responsibility         development / compute / cloud / deploy
+  -> Archetype      public responsibility         pilot / compute / cloud / deploy
   -> Hardware       public-safe capacity summary  CPU, memory, accelerator, storage
   -> Installation   private disposable state      OS, drivers, tools, configuration
   -> Operations     restricted mapping            access, ownership, services, evidence
@@ -40,7 +42,8 @@ Source control coordinates changes. Artifact storage carries build outputs, repo
 
 | Workload class | Preferred node | Typical gates |
 | --- | --- | --- |
-| Interactive editing and short feedback loops | `dev-01` | installation health, user-session capacity |
+| Operator control, review and remote-terminal feedback | Pilot (control only) | installation health, authenticated connectivity, user-session capacity |
+| Project source-writing and build/test feedback | Independently admitted isolated worker | repository contract, architecture, isolation, capacity, writer ownership |
 | CPU or memory-intensive build and test | `compute-01` | architecture, resource budget, bounded execution |
 | CUDA workload | `compute-01` | accelerator compatibility, runtime verification, thermals |
 | ARM64 remote work | an admitted `cloud-*` ordinal sized for the job | architecture, memory ceiling, cost, ownership, storage, recovery |

@@ -283,7 +283,7 @@ svg[data-theme="dark"] { --bg: #020617; --grid: #1e293b; --text: #ffffff; --text
 rect.c-bg-rect { fill: var(--bg); }
 </style><rect width="100%" height="100%" class="c-bg-rect"/>
         <title id="archify-diagram-title">Heterogeneous Compute Fabric</title>
-        <desc id="archify-diagram-description">A four-node fabric routes reviewed source from dev-01 to x86 CUDA, ARM64 cloud, and deployment roles, producing immutable artifacts while operational access remains private.</desc>
+        <desc id="archify-diagram-description">A four-node fabric routes reviewed source from Pilot to x86 CUDA, ARM64 cloud, and deployment roles, producing immutable artifacts while operational access remains private.</desc>
         <!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -336,8 +336,8 @@ rect.c-bg-rect { fill: var(--bg); }
         <text x="135" y="353" class="t-muted" font-size="9" text-anchor="middle">capabilities + acceptance</text>
         </g>
 
-        <g id="node-dev" data-node-id="dev" data-node-label="dev-01" aria-label="dev-01, Ryzen 7 7840S · 32 GiB · Radeon 780M, Public capability map" data-node-kind="frontend" data-node-sublabel="Ryzen 7 7840S · 32 GiB · Radeon 780M" data-node-tag="interactive control" data-node-context="Public capability map">
-          <title>dev-01 · Ryzen 7 7840S · 32 GiB · Radeon 780M · Public capability map · interactive control</title>
+        <g id="node-dev" data-node-id="dev" data-node-label="Pilot" aria-label="Pilot, Control-only workstation, Public capability map" data-node-kind="frontend" data-node-sublabel="Control-only workstation" data-node-tag="operator control" data-node-context="Public capability map">
+          <title>Pilot · Control-only workstation · Public capability map · operator control</title>
           <rect x="260" y="270" width="240" height="138" rx="6" class="c-mask"/>
           <rect x="260" y="270" width="240" height="138" rx="6" class="c-frontend" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(266 276) scale(0.6875)">
@@ -346,9 +346,9 @@ rect.c-bg-rect { fill: var(--bg); }
             <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
             <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
           </g>
-          <text data-node-label="" x="380" y="337" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">dev-01</text>
-        <text x="380" y="353" class="t-muted" font-size="9" text-anchor="middle">Ryzen 7 7840S · 32 GiB · Radeon 780M</text>
-        <text x="380" y="400" class="t-frontend" font-size="7" text-anchor="middle">interactive control</text>
+          <text data-node-label="" x="380" y="337" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Pilot</text>
+        <text x="380" y="353" class="t-muted" font-size="9" text-anchor="middle">Control-only workstation</text>
+        <text x="380" y="400" class="t-frontend" font-size="7" text-anchor="middle">operator control</text>
         </g>
 
         <g id="node-source" data-node-id="source" data-node-label="Versioned source" aria-label="Versioned source, reviewed commits, Public capability map" data-node-kind="messagebus" data-node-sublabel="reviewed commits" data-node-context="Public capability map">

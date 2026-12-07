@@ -1,12 +1,16 @@
 # Heterogeneous Compute Fabric
 
+**Operator topology:** a single Pilot control workstation is the interactive interface. There is no separate development node. Project coding, builds and tests execute on independently admitted workers; persistent services and recoverable state remain separately owned. Public examples do not describe live host identities, active admission or a current capacity inventory.
+
 A public reference architecture for coordinating heterogeneous development, accelerator, cloud, and service nodes.
 
 The fabric distributes **jobs and immutable artifacts**. It does not merge machines into one virtual computer or split one workload across incompatible devices by default.
 
-![Heterogeneous compute fabric architecture](docs/diagrams/current-fabric.svg)
+![Reference Fabric architecture](docs/diagrams/current-fabric.svg)
 
-## Nominal fleet capacity
+The diagram is a reference capability map with historical worker hardware examples, not a live fleet map.
+
+## Historical nominal fleet capacity (August 2026 snapshot)
 
 | Capacity | Combined inventory | Notes |
 | --- | ---: | --- |
